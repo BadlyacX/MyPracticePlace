@@ -6,16 +6,13 @@ public class TestJava_20261130a {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String str = sc.next();
+        System.out.print(String.join("   ", str.split("")));
 
-        for (int i = 0; i <= str.length(); i++) {
-
-        }
-
-        StringBuilder sb = new StringBuilder();
-        for (char c : str.toCharArray()) {
-            sb.append(c).append("   ");
-        }
-        System.out.println(sb.toString().stripTrailing());
+//        StringBuilder sb = new StringBuilder();
+//        for (char c : str.toCharArray()) {
+//            sb.append(c).append("   ");
+//        }
+        // System.out.println(sb.toString().stripTrailing());
     }
 }
 // 42139
