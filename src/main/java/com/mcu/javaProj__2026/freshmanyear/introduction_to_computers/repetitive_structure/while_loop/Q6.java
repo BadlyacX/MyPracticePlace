@@ -9,14 +9,8 @@ public class Q6 {
         int number = sc.nextInt();
 
         int i = 2;
-        int j = 2;
-        while (i <= number) {
-            isPrime = true;
-
-            while (j <= Math.sqrt(i)) {
-                if (i % j == 0) isPrime = false;
-                j++;
-            }
+        while (isPrime && i * i <= number) {
+            if (number % i == 0) isPrime = false;
             i++;
         }
         System.out.println(isPrime ? "此數為質數" : "此數不是質數");
